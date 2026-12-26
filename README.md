@@ -40,4 +40,4 @@ Because Somae stores your data locally on your device, you have complete control
 
 We may update this Privacy Policy as new features are added. Any updates will be posted on this page with a revised effective date.
 
-If you have questions about this Privacy Policy, contact us at: **[Your Contact Email]**
+If you have questions about this Privacy Policy, contact us at: neglect.20-babbler@icloud.com
